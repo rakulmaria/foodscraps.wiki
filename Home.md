@@ -1,1 +1,1 @@
-Welcome to the foodscraper wiki!
+This wiki page will contain relevant documents and notes for this project.

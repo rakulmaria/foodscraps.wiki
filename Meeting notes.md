@@ -25,23 +25,21 @@ Supervision meetings should be structured as follows
 # 25-02-2026
 
 ## Progress This Week
-<!-- What did you actually get done? Bullet points or prose, whatever works for you -->
 
-- 
+- Preliminary Project Statement
+- Gantt diagram
 
 ## Blockers & Challenges
-<!-- Anything slowing you down or that you're stuck on -->
 
 - 
 
 
 ## Questions for Supervisor
-<!-- Things to raise in your meeting — add to this throughout the week -->
 
-1. 
+1. My preliminary project statement feels more like research project + master thesis. How should I structure it?
+2. Litterature review / existing research: [PRISMA Reporting Guidelines](https://www.prisma-statement.org/)
 
 ## Next Steps & Action Items
-<!-- Agreed actions coming out of your meeting -->
 
 | Task | Owner | By when |
 |------|-------|---------|
@@ -51,29 +49,24 @@ Supervision meetings should be structured as follows
 ---
 
 *Notes from meeting:*
-<!-- Jot anything down here during your half hour -->
 
 ---
 
 # XX-03-2026
 
 ## Progress This Week
-<!-- What did you actually get done? Bullet points or prose, whatever works for you -->
 
 - 
 
 ## Blockers & Challenges
-<!-- Anything slowing you down or that you're stuck on -->
 
 - 
 
 ## Questions for Supervisor
-<!-- Things to raise in your meeting — add to this throughout the week -->
 
 1. 
 
 ## Next Steps & Action Items
-<!-- Agreed actions coming out of your meeting -->
 
 | Task | Owner | By when |
 |------|-------|---------|
@@ -83,29 +76,24 @@ Supervision meetings should be structured as follows
 ---
 
 *Notes from meeting:*
-<!-- Jot anything down here during your half hour -->
 
 ---
 
 # XX-03-2026
 
 ## Progress This Week
-<!-- What did you actually get done? Bullet points or prose, whatever works for you -->
 
 - 
 
 ## Blockers & Challenges
-<!-- Anything slowing you down or that you're stuck on -->
 
 - 
 
 ## Questions for Supervisor
-<!-- Things to raise in your meeting — add to this throughout the week -->
 
 1. 
 
 ## Next Steps & Action Items
-<!-- Agreed actions coming out of your meeting -->
 
 | Task | Owner | By when |
 |------|-------|---------|
@@ -115,29 +103,24 @@ Supervision meetings should be structured as follows
 ---
 
 *Notes from meeting:*
-<!-- Jot anything down here during your half hour -->
 
 ---
 
 # XX-03-2026
 
 ## Progress This Week
-<!-- What did you actually get done? Bullet points or prose, whatever works for you -->
 
 - 
 
 ## Blockers & Challenges
-<!-- Anything slowing you down or that you're stuck on -->
 
 - 
 
 ## Questions for Supervisor
-<!-- Things to raise in your meeting — add to this throughout the week -->
 
 1. 
 
 ## Next Steps & Action Items
-<!-- Agreed actions coming out of your meeting -->
 
 | Task | Owner | By when |
 |------|-------|---------|
@@ -147,29 +130,24 @@ Supervision meetings should be structured as follows
 ---
 
 *Notes from meeting:*
-<!-- Jot anything down here during your half hour -->
 
 ---
 
 # XX-03-2026
 
 ## Progress This Week
-<!-- What did you actually get done? Bullet points or prose, whatever works for you -->
 
 - 
 
 ## Blockers & Challenges
-<!-- Anything slowing you down or that you're stuck on -->
 
 - 
 
 ## Questions for Supervisor
-<!-- Things to raise in your meeting — add to this throughout the week -->
 
 1. 
 
 ## Next Steps & Action Items
-<!-- Agreed actions coming out of your meeting -->
 
 | Task | Owner | By when |
 |------|-------|---------|
@@ -179,6 +157,5 @@ Supervision meetings should be structured as follows
 ---
 
 *Notes from meeting:*
-<!-- Jot anything down here during your half hour -->
 
 ---
