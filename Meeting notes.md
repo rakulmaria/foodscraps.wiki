@@ -22,7 +22,7 @@ Supervision meetings should be structured as follows
 
 ---
 
-# 25-02-2026
+# 27-02-2026
 
 ## Progress This Week
 
@@ -36,8 +36,9 @@ Supervision meetings should be structured as follows
 
 ## Questions for Supervisor
 
-1. My preliminary project statement feels more like research project + master thesis. How should I structure it?
-2. Litterature review / existing research: [PRISMA Reporting Guidelines](https://www.prisma-statement.org/)
+1. Scope of the project: My preliminary project statement feels more like research project + master thesis. What's the scope? Is it too big?
+2. Project is very hands-on, difficult to understand the academia/"research" aspect of it.
+3. Litterature review / existing research: [PRISMA Reporting Guidelines](https://www.prisma-statement.org/)
 
 ## Next Steps & Action Items
 
