@@ -59,6 +59,7 @@ Supervision meetings should be structured as follows
 
 - get familiar with domain, fx. look into [IPCC](https://www.ipcc.ch/) 
 - get familiar with API
+- setup initial report structure
 
 ### Links
 
