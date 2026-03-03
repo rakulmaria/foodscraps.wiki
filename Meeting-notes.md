@@ -11,6 +11,7 @@
 ## Questions for Supervisor
 
 1. Do you have a preferred report structure? I found [this template](https://github.itu.dk/bapl/itu_thesis_template) but I was thinking about trying our typst
+2. Usage of AI / LLM
 
 ## Next Steps & Action Items
 
