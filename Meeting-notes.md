@@ -10,7 +10,7 @@
 
 ## Questions for Supervisor
 
-1. Do you have a preferred report structure? I was thinking about trying our typst
+1. Do you have a preferred report structure? I found [this template](https://github.itu.dk/bapl/itu_thesis_template) but I was thinking about trying our typst
 
 ## Next Steps & Action Items
 
@@ -48,11 +48,11 @@
 ### Other takes
 
 1. Restaurant project: there isn't really anything very similar to this out there, and that is also a good gap to fill. this can be documented
-2. climate change production patterns in different countries, poor / rich etc. hans't seen anything. 
+2. climate change production patterns in different countries, poor / rich etc. hans't seen anything. fx. personal carbon footprint inequality, [aticle here](https://www.nature.com/articles/s41558-024-02130-y)
 
 > max burger has one of them and we can compare our estimate to their estimate, or look at discussion 
 
-> flavour network based on recipes, also a way of doing it by looking into that
+> flavour network based on recipes, also a way of doing it by looking into that. [article here](https://www.nature.com/articles/srep00196.pdf)
 
 ## Next Steps & Action Items
 
@@ -60,10 +60,6 @@
 - get familiar with API
 - setup initial report structure
 
-### Links
-
-- https://www.nature.com/articles/s41558-024-02130-y
-- https://www.nature.com/articles/srep00196.pdf
 
 ---
 
