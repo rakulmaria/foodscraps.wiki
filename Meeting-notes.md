@@ -1,4 +1,4 @@
-# 04-03-2026
+# 11-03-2026
 
 ## Progress This Week
 
@@ -6,18 +6,62 @@
 
 ## Blockers & Challenges
 
-- 
+- API key is not valid
+- `maxResultCount`: Specifies the maximum number of place results to return. Must be between 1 and 20 (default) inclusive.
+- maybe in combination with [Places Aggregated](https://developers.google.com/maps/documentation/places-aggregate)?
+  - returns 2648 entries when searching for restaurants in copenhagen
+- quick search on https://datacvr.virk.dk/ shows that there are 4.235 restaurants that are registered in CPH (1668 companies + 2567 p-enheder, which fx. can be a sub-company (cofoco chain -> cofoco restaurants))
+- [apify](https://blog.apify.com/google-places-api-limits/): creates a grid where data is fetched from
+
+### Solutions
+
+- probably need to use a KD tree
 
 ## Questions for Supervisor
 
-1. Do you have a preferred report structure? I found [this template](https://github.itu.dk/bapl/itu_thesis_template) but I was thinking about trying our typst
-2. Usage of AI / LLM
+1. 
 
 ## Next Steps & Action Items
 
 ---
 
 *Notes from meeting:*
+
+---
+
+# 04-03-2026
+
+## Progress This Week
+
+- Initial setup for Google Maps API
+- More research / existing work
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. Do you have a preferred report structure? I found [this template](https://github.itu.dk/bapl/itu_thesis_template) + Sune Lehman's guide. But I was thinking about trying our typst
+   1. use whatever you prefer
+2. Usage of AI / LLM
+   1. disclose what you used AI for
+   2. be careful for litterature review!
+
+## Next Steps & Action Items
+
+- maybe open street maps ?
+- LAST resort: have to do selenium
+
+---
+
+*Notes from meeting:*
+
+- how expensive is it to make the calls
+  - the first 5000 calls are free so no worries
+- make calls for EVERYTHING it's fine, we'll clean data later
+- % reviews + opening hours
+
 
 ---
 
