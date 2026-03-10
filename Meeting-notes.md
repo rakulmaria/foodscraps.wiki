@@ -6,7 +6,9 @@
 - maybe in combination with [Places Aggregated](https://developers.google.com/maps/documentation/places-aggregate)?
   - returns 2648 entries when searching for restaurants in copenhagen
 - quick search on https://datacvr.virk.dk/ shows that there are 4.235 restaurants that are registered in CPH (1668 companies + 2567 p-enheder, which fx. can be a sub-company (cofoco chain -> cofoco restaurants))
-- [apify](https://blog.apify.com/google-places-api-limits/): creates a grid where data is fetched from
+- created a `quadtree` data structure file which i have tested on a mini area of vesterbro
+- it successfully fetches 31 restaurants in that area and the aggrergated API does the same
+- implementation builds a quadtree and iteratively searches further down that tree until the response from the api call is no longer than 20
 
 ## Blockers & Challenges
 
