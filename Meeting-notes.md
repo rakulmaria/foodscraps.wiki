@@ -2,20 +2,20 @@
 
 ## Progress This Week
 
-- 
-
-## Blockers & Challenges
-
-- API key is not valid
 - `maxResultCount`: Specifies the maximum number of place results to return. Must be between 1 and 20 (default) inclusive.
 - maybe in combination with [Places Aggregated](https://developers.google.com/maps/documentation/places-aggregate)?
   - returns 2648 entries when searching for restaurants in copenhagen
 - quick search on https://datacvr.virk.dk/ shows that there are 4.235 restaurants that are registered in CPH (1668 companies + 2567 p-enheder, which fx. can be a sub-company (cofoco chain -> cofoco restaurants))
 - [apify](https://blog.apify.com/google-places-api-limits/): creates a grid where data is fetched from
 
+## Blockers & Challenges
+
+- API key is not valid
+- can only fetch 20 places at a time $2648 / 20 = 133$ calls
+
 ### Solutions
 
-- probably need to use a KD tree
+- probably need to use a KD tree / quad tree ? 
 
 ## Questions for Supervisor
 
