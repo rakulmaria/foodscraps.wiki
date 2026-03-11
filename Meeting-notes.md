@@ -7,12 +7,13 @@
   - returns 2648 entries when searching for restaurants in copenhagen
 - quick search on https://datacvr.virk.dk/ shows that there are 4.235 restaurants that are registered in CPH (1668 companies + 2567 p-enheder, which fx. can be a sub-company (cofoco chain -> cofoco restaurants))
 - created a `quadtree` data structure file which i have tested on a mini area of vesterbro
-- it successfully fetches 31 restaurants in that area and the aggrergated API does the same
-- implementation builds a quadtree and iteratively searches further down that tree until the response from the api call is no longer than 20
+  - it successfully fetches 31 restaurants in that area and the aggrergated API does the same
+  - implementation builds a quadtree and iteratively searches further down that tree until the response from the api call is < 20
 
 ## Blockers & Challenges
 
 - API key is not valid
+  - got new API key, works
 - can only fetch 20 places at a time $2648 / 20 = 133$ calls
 
 ### Solutions
@@ -21,13 +22,17 @@
 
 ## Questions for Supervisor
 
-1. 
 
 ## Next Steps & Action Items
+
+- scale up to CPH and see how it performs
 
 ---
 
 *Notes from meeting:*
+
+- i'm doing good, on the right path and self-driven so all is good
+- people complaining about no menu avail
 
 ---
 
