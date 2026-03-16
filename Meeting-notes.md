@@ -2,7 +2,11 @@
 
 ## Progress This Week
 
-- 
+- Ran the script with `CPH_BOUNDS` and stored a stats report, in total it took 15m 37s for main thread
+  - limit = 10
+  - limit = 20
+  - diff = 28 restaurants
+- Trying to understand the data. 65 columns, figured out their relevance (low - medium - high)
 
 ## Blockers & Challenges
 
@@ -10,7 +14,8 @@
 
 ## Questions for Supervisor
 
-1. 
+1. My idea: the final project is the collection of CPH data + data sheet, published on Kaggle (similar to DITW)
+2. Research Assistant?
 
 ## Next Steps & Action Items
 
