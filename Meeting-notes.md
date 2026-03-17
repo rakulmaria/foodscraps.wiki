@@ -7,6 +7,7 @@
   - limit = 20
   - diff = 28 restaurants
 - Trying to understand the data. 65 columns, figured out their relevance (low - medium - high)
+- Report
 
 ## Blockers & Challenges
 
@@ -15,7 +16,11 @@
 ## Questions for Supervisor
 
 1. My idea: the final project is the collection of CPH data + data sheet, published on Kaggle (similar to DITW)
-2. Research Assistant?
+2. Claude Code
+
+## Other
+
+1. Research Assistant?
 
 ## Next Steps & Action Items
 
