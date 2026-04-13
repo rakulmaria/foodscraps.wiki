@@ -1,3 +1,27 @@
+# 15-04-2026
+
+## Progress This Week
+
+- Removed `TEMPORARILY_CLOSED` restaurants from the DF in order to not plot them
+- Plotted the restaurants using plotly express
+- Streamlit
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. 
+
+## Next Steps & Action Items
+
+---
+
+*Notes from meeting:*
+
+---
+
 # 18-03-2026
 
 ## Progress This Week
@@ -17,16 +41,42 @@
 
 1. My idea: the final project is the collection of CPH data + data sheet, published on Kaggle (similar to DITW)
 2. Claude Code
+   1. less knowledge about your code
+   2. might get worse at reading and writing code
+   3. follow itu genAI guidelines
+3. copilot.itu.dk
 
 ## Other
 
 1. Research Assistant?
+   1. depend what you want to do
+   2. seems you have mental resilient
+   3. phd is alot of breaking
+   4. find a great supervisor that can teach you and nice to you on a personal level
+   5. closed calls: project is defined
+   6. open calls: define your own phd project
+      1. itu 3 and dasya 10
+2. 
 
 ## Next Steps & Action Items
+
+- plot lat/lon of the data points, and some information
+  - main type
+  - price range
+  - closed/operational
 
 ---
 
 *Notes from meeting:*
+
+- before moving on, plot lat/lon of the data points, and some information
+  - main type
+  - price range
+  - closed/operational
+- what about menu link, some restaurants might not have it
+- step 1: following the URI and opening menus/seeing them
+- step 2: analyzing those menus might be the tough part
+  - maybe figure out, how many images, how many pdfs, how many websites etc.
 
 ---
 
@@ -151,7 +201,7 @@
 
 ---
 
-# XX-03-2026
+# XX-04-2026
 
 ## Progress This Week
 
