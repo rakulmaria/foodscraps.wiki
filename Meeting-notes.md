@@ -1,3 +1,31 @@
+# 23-04-2026
+
+## Progress This Week
+
+- 2D histogram done
+- + interactive heatmap 
+- menu / no menu work, requires selenium setup
+  - all entries have `googleMapsUri`
+  - selenium checks if the menu field is there
+
+## Blockers & Challenges
+
+- menu / no menu work, requires selenium setup
+  - all entries have `googleMapsUri`
+  - selenium checks if the menu field is there
+
+## Questions for Supervisor
+
+1. 
+
+## Next Steps & Action Items
+
+---
+
+*Notes from meeting:*
+
+---
+
 # 15-04-2026
 
 ## Progress This Week
@@ -19,6 +47,28 @@
 ---
 
 *Notes from meeting:*
+
+- step 1: understand the shape of data
+  - plot probability / count / frac (40%) on y-axis
+    - x-axis
+    - main type top 20
+    - price range + sum
+    - menu / no menu
+    - pdf / images / html / ?
+  - plot correlation between has_menu (y-axis) and other features
+    - price label
+    - average rating
+  - visit each link and see what's there
+    - how many even have the field
+    - how many pdfs
+    - htmls
+- depending on what the menu data looks like we'll attack it differently
+  - html: BS
+  - pdf / image: LLM's
+- draft of the report ready in 2 weeks
+  - will take ~2 days to read it
+  - i need time to implement the things
+- change the scatterplot to 2D histogram 
 
 ---
 
