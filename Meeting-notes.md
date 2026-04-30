@@ -2,6 +2,34 @@
 
 ## Progress This Week
 
+- writing and plotting
+
+## Blockers & Challenges
+
+-
+
+## Questions for Supervisor
+
+1. how to refer to code, sometimes I do in-line snippets, sometimes nothing. i guess codebase is also part of hand-in? should I link to the files directly via github link?
+2. boxplot: median vs. mean, what's the dif?
+
+
+## Next Steps & Action Items
+
+-  how to write an [abstract](https://www.nature.com/documents/nature-summary-paragraph.pdf)
+-  binplot: 600 + col for the last entries instead of excluding
+
+---
+
+*Notes from meeting:*
+
+- 
+---
+
+# 23-04-2026
+
+## Progress This Week
+
 - 2D histogram done
 - + interactive heatmap 
 - menu / no menu work, requires selenium setup
@@ -13,16 +41,23 @@
 - menu / no menu work, requires selenium setup
   - all entries have `googleMapsUri`
   - selenium checks if the menu field is there
+- timebox: 2 hours to see if it is feasible, otherwise future work
 
 ## Questions for Supervisor
 
-1. 
+1. report length? 
+   1. no official requirements due to diverse projects
+   2. 10 - 15 - 20 pages
 
 ## Next Steps & Action Items
 
+1. kepler.gl: easy to use and makes nice
+2. response from request: if the response contains the menu-link, we can use it. otherwise wait for future work
 ---
 
 *Notes from meeting:*
+
+- https://byudvikling.kk.dk/klima/klimaplan possible to use for introduction / background
 
 ---
 
