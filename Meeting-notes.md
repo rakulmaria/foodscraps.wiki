@@ -1,4 +1,123 @@
-# 23-04-2026
+# 09-09-2026
+
+## Progress This Week
+
+- Worked on a bit of prompt engineering + reading up on the topic
+- Collected data using my prompt, and using the mini-box
+- Used [AI Models Directory](https://llmgateway.io/models?view=table&filters=1&webSearch=true&vision=true&sortField=provider&sortDir=asc&category=reasoning) to figure out what LLMs to choose
+- Read article about flavour networks
+- [What's on the menu? project](https://clickhouse.com/docs/get-started/sample-datasets/menus)
+
+## Blockers & Challenges
+
+- I really need a plan with some deadlines
+- Since menu data is so unavailable, thinking about just building a platform where we can systematically collect it
+  - Have restaurants upload images of their current menu
+- How to evaluate LLMs response? When do I know that a menu is correct or not?
+- Already hit API usage limit. Managed to get from 5 models, wanted 7
+
+## Questions for Supervisor
+
+1. How can I know how "well" LLM's respond?
+2. "Inter-annotator agreement" such as Krippendorff’s Alpha ?
+3. why is prompt repeated N times? is it to see if responses are the same or to check for hallucination or what?
+4. Maybe it would be better to just ask for getting the data in the same structured format? Because right now I just get a link to a possible menu, which can be HTML PDF JPG etc., and getting it from there to structured is a complicated process
+5. 
+
+## Next Steps & Action Items
+
+- Pick one model and use it, or two
+- next week: settle on prompt
+- try for all of CPH
+- C40s: https://www.c40.org/ 
+- data ready in 1 month!
+
+1. Extract the menu and save it
+2. Extract ingredients from the menus
+3. Use two models, have them do the same work, see if they agree
+
+- Avoid japanese, chinese and arabic restaurants. Focus on european / USA
+
+---
+
+*Notes from meeting:*
+
+---
+
+# 12-08-2026
+
+> Meeting discussing changing topic for the thesis to digitalization of archive data set from the National Museum of the Faroe Islands.
+
+> Wolt has a `getMenu` API
+
+---
+
+## The problem
+
+- The National Museum of the Faroe Islands (Tjóðsavnið) had a large bird count across the whole country in 1981. 
+- Most of the content has been scanned and is available in digital form, but not *everything*.
+  - The counts are
+- Not *everything* is digitalized but they claim that it is easy to scan the final documents
+  - Probably possible to work around without all the data ?
+- Making the data easily accessible to humans would be a good outcome.
+- Storing them in a digital system/program with lookups + visualization of the points
+
+## The uncertainty
+
+- Is it "computer sciency" enough? Myself I believe it is interesting and would give value to the National Museum, but I'm uncertain that it would "demonstrate my skills" well enough
+- Kaggle
+
+
+- Comparing OCR models across the data
+- Visual models vs. OCR
+
+
+- LLM Gateway: aggregator, use one api and then each of them calls different 
+- https://www.nature.com/articles/srep00196
+
+
+# 06-05-2026
+
+## Progress This Week
+
+- report report report
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. seems weird w/o conclusion, but is this okay? heh
+2. methods & material / data
+  
+From Google's Terms of Service
+
+> 3.2.3 Restrictions Against Misusing the Services.
+
+> (a) No Scraping. Customer will not export, extract, or otherwise scrape Google Maps Content for use outside the Services. For example, Customer will not: (i) pre-fetch, index, store, reshare, or rehost Google Maps Content outside the services; (ii) bulk download Google Maps tiles, Street View images, geocodes, directions, distance matrix results, roads information, places information, elevation values, and time zone details; (iii) copy and save business names, addresses, or user reviews; or (iv) use Google Maps Content with text-to-speech services.
+
+## Next Steps & Action Items
+
+- query: includedTypes = restaurants
+- example of a restaurant: 
+- more meat on the discussion part, ask critical questions. maybe bing?
+- breakpoints at the moment, needs to be more like "one single story"
+  
+## Exam
+
+- Oral exam, Michele
+- 40 mins from enter until done
+- Prepare a presentation with slides, 10-12 minutes is a good point, above 15 will be cut off
+- We'll have a discussion
+
+---
+
+*Notes from meeting:*
+
+---
+
+# 30-04-2026
 
 ## Progress This Week
 
@@ -286,7 +405,7 @@
 
 ---
 
-# XX-04-2026
+# XX-09-2026
 
 ## Progress This Week
 
