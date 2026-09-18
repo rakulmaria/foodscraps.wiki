@@ -1,3 +1,38 @@
+# 14-09-2026
+
+## Progress This Week
+
+- Prompt Engineering
+- Manual runs: 20 restaurants. overall results (3 tries, 2 models)
+  - correct: ~0.7%
+  - suboptimal: ~0.08%
+  - incorrect: ~0.22
+  - overall, claude did better at finding correct results while copilot has more incorrect results and no suboptimal
+- Considering TDD instead of trial and error? but it costs
+  - `promptfoo` and `deepeval`
+
+## Blockers & Challenges
+
+- 
+
+## Questions for Supervisor
+
+1. Writing from research project, how much to re-use?
+2. My goal is to hand-in pre-christmas, is that doable
+
+## Next Steps & Action Items
+
+- Try to see if we can get menu information in structured JSON from the menu links we have now
+- Dishes or ingredient level?
+- LLM Gateway: run it for 400 restaurants -- 3 models
+
+---
+
+*Notes from meeting:*
+
+---
+
+
 # 09-09-2026
 
 ## Progress This Week
